@@ -1,0 +1,14 @@
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\bin\Debug\net8.0\soru1.exe
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\bin\Debug\net8.0\soru1.deps.json
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\bin\Debug\net8.0\soru1.runtimeconfig.json
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\bin\Debug\net8.0\soru1.dll
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\bin\Debug\net8.0\soru1.pdb
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.AssemblyInfoInputs.cache
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.AssemblyInfo.cs
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.csproj.CoreCompileInputs.cache
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.dll
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\refint\soru1.dll
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.pdb
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\soru1.genruntimeconfig.cache
+C:\Users\Aytekin\Desktop\Copluk\Software\C# Projeleri\OdevProg\Hafta8Odev\soru1\obj\Debug\net8.0\ref\soru1.dll
